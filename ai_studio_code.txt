@@ -1,0 +1,12 @@
+biblioteca-node/
+├── data/
+│   └── biblioteca.db       (Se creará automáticamente)
+├── public/
+│   ├── index.html          (Archivo único de la interfaz)
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       └── app.js
+├── server.js               (Servidor Express)
+├── database.js             (Configuración de SQLite)
+└── package.json            (Dependencias)

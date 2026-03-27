@@ -1,0 +1,53 @@
+:root {
+    --primary: #2c3e50;
+    --secondary: #34495e;
+    --accent: #3498db;
+    --light: #f8f9fa;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f7f6;
+}
+
+#sidebar {
+    min-width: 250px;
+    max-width: 250px;
+    min-height: 100vh;
+    background: var(--primary);
+    color: white;
+    transition: all 0.3s;
+}
+
+#sidebar .nav-link {
+    color: rgba(255,255,255,0.7);
+    padding: 15px 20px;
+}
+
+#sidebar .nav-link:hover, #sidebar .nav-link.active {
+    color: white;
+    background: var(--secondary);
+}
+
+.card-stats {
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.card-stats:hover {
+    transform: translateY(-5px);
+}
+
+.main-content {
+    width: 100%;
+    padding: 20px;
+}
+
+#login-page {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+}
